@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/seatsync-ui/static/css/main.986a4743.css",
+    "main.js": "/seatsync-ui/static/js/main.95c21c94.js",
+    "static/media/SeatNSyncLogo.jpeg": "/seatsync-ui/static/media/SeatNSyncLogo.55a1c95ec0190039d301.jpeg",
+    "index.html": "/seatsync-ui/index.html",
+    "main.986a4743.css.map": "/seatsync-ui/static/css/main.986a4743.css.map",
+    "main.95c21c94.js.map": "/seatsync-ui/static/js/main.95c21c94.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.986a4743.css",
+    "static/js/main.95c21c94.js"
+  ]
+}
